@@ -1,5 +1,8 @@
 # install-temius
 
+- 安装包
+链接: https://pan.baidu.com/s/1W7jW4DHhW36BwHvU872GDg 提取码: xwk6
+
 ## 方式一
 - 下载文件，如下图所示
 ![alt text](img/image-13.png)
